@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="Admin_TestCases.Example12">
+        <methods>
+          <include name="editPage"/>
+          <include name="email_TestBox"/>
+          <include name="uniqueID_TestBox"/>
+          <include name="MultiSelect_component"/>
+          <include name="tearDown"/>
+          <include name="number_Module_Admin"/>
+          <include name="Calculation_Module"/>
+          <include name="setUP"/>
+          <include name="FullName_Textbox"/>
+          <include name="MultiSelect_components"/>
+          <include name="select_Component"/>
+        </methods>
+      </class> <!-- Admin_TestCases.Example12 -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->
